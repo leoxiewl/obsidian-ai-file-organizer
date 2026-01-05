@@ -1,0 +1,51 @@
+{
+  "apiBaseUrl": "https://api.openai.com/v1",
+  "apiKey": "YOUR_API_KEY_HERE",
+  "model": "gpt-3.5-turbo",
+  "folderRules": [
+    {
+      "id": "1",
+      "name": "Projects - 项目",
+      "path": "1-Projects",
+      "description": "有明确目标和截止日期的短期项目。包括：正在进行的工作项目、个人项目、需要在特定时间内完成的任务、有明确交付成果的计划。例如：开发新功能、写作项目、活动策划、课程学习等",
+      "keywords": ["project", "deadline", "goal", "task", "milestone", "sprint", "deliverable", "项目", "任务", "目标", "截止日期"]
+    },
+    {
+      "id": "2",
+      "name": "Areas - 责任领域",
+      "path": "2-Areas",
+      "description": "需要持续关注和维护的生活/工作领域，没有明确结束时间。包括：健康、财务、职业发展、人际关系、技能提升、家庭生活、个人成长等长期关注的方面。这些是需要持续投入精力的领域",
+      "keywords": ["area", "responsibility", "health", "finance", "career", "relationship", "skill", "personal growth", "领域", "健康", "财务", "职业", "成长"]
+    },
+    {
+      "id": "3",
+      "name": "Resources - 资源库",
+      "path": "3-Resources",
+      "description": "参考资料、学习材料、工具文档、灵感收集。包括：教程、文章收藏、书籍笔记、研究资料、技术文档、模板、备忘清单、有用的网站链接、代码片段等。这些是你将来可能会用到的知识和信息",
+      "keywords": ["resource", "reference", "tutorial", "article", "documentation", "template", "guide", "learning", "资源", "教程", "文档", "参考", "模板"]
+    },
+    {
+      "id": "4",
+      "name": "Archives - 归档",
+      "path": "4-Archives",
+      "description": "已完成的项目、不再活跃的内容、历史记录。包括：已完成的项目资料、过时的信息、不再相关的笔记、历史会议记录、旧的想法和草稿。这些内容暂时不需要但可能有参考价值",
+      "keywords": ["archive", "completed", "finished", "old", "inactive", "past", "history", "归档", "完成", "历史", "过时"]
+    },
+    {
+      "id": "5",
+      "name": "Daily Notes - 日常笔记",
+      "path": "0-Daily",
+      "description": "每日记录、日记、临时想法、快速笔记、待整理的内容。包括：今天的想法、随手记录、会议速记、临时TODO、当天的感想等。这些是日常产生的碎片化内容",
+      "keywords": ["daily", "journal", "diary", "today", "quick note", "inbox", "日记", "今天", "每日", "随笔"]
+    },
+    {
+      "id": "6",
+      "name": "Meeting Notes - 会议记录",
+      "path": "1-Projects/Meetings",
+      "description": "各类会议的记录和纪要。包括：团队会议、一对一会议、客户会议、项目讨论会、头脑风暴会议的记录，包含会议议程、讨论内容、决策事项、行动项等",
+      "keywords": ["meeting", "discussion", "agenda", "minutes", "standup", "会议", "讨论", "纪要"]
+    }
+  ],
+  "autoOrganize": true,
+  "excludedFolders": [".obsidian", ".trash", "Templates"]
+}

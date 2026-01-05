@@ -1,0 +1,32 @@
+/* Optional: Add custom styles for the plugin UI */
+
+.folder-rules-container {
+    max-height: 60vh;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+.folder-rule-editor {
+    background: var(--background-secondary);
+}
+
+.folder-rule-item {
+    padding: 10px;
+    margin: 5px 0;
+    background: var(--background-secondary);
+    border-radius: 5px;
+}
+
+.folder-rules-list {
+    margin-top: 15px;
+}
+
+.modal-button-container .setting-item {
+    border: none;
+    padding: 0;
+}
+
+.modal-button-container .setting-item-control {
+    display: flex;
+    gap: 10px;
+}
